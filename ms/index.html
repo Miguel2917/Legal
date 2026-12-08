@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasar Privasi — Nando Player</title>
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --ink: #201c26;
+    --ink-dim: #57505f;
+    --rule: #e4ddd0;
+    --accent: #6b2545;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17151b;
+      --ink: #eee9e2;
+      --ink-dim: #a79fb0;
+      --rule: #37313f;
+      --accent: #d68fb0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 6px;
+    line-height: 1.2;
+  }
+  .meta {
+    color: var(--ink-dim);
+    font-size: 14px;
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 18px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+  p, li { font-size: 15.5px; color: var(--ink); }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+  .box {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    font-size: 14.5px;
+    color: var(--ink-dim);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    margin: 16px 0;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  th { color: var(--ink-dim); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--ink-dim);
+    font-size: 13px;
+  }
+  footer a { color: var(--ink-dim); text-decoration: underline; }
+  .lang-switch { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13.5px; color: var(--ink-dim); margin: 0 0 20px; }
+  .lang-switch span { font-weight: 600; color: var(--ink); }
+  .lang-switch a { text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+</style>
+<link rel="alternate" hreflang="es" href="https://miguel2917.github.io/Legal/">
+<link rel="alternate" hreflang="en" href="https://miguel2917.github.io/Legal/en/">
+<link rel="alternate" hreflang="pt" href="https://miguel2917.github.io/Legal/pt/">
+<link rel="alternate" hreflang="fr" href="https://miguel2917.github.io/Legal/fr/">
+<link rel="alternate" hreflang="de" href="https://miguel2917.github.io/Legal/de/">
+<link rel="alternate" hreflang="id" href="https://miguel2917.github.io/Legal/id/">
+<link rel="alternate" hreflang="ms" href="https://miguel2917.github.io/Legal/ms/">
+<link rel="alternate" hreflang="tl" href="https://miguel2917.github.io/Legal/tl/">
+<link rel="alternate" hreflang="sw" href="https://miguel2917.github.io/Legal/sw/">
+<link rel="alternate" hreflang="hi" href="https://miguel2917.github.io/Legal/hi/">
+<link rel="alternate" hreflang="ja" href="https://miguel2917.github.io/Legal/ja/">
+<link rel="alternate" hreflang="ko" href="https://miguel2917.github.io/Legal/ko/">
+<link rel="alternate" hreflang="x-default" href="https://miguel2917.github.io/Legal/en/">
+</head>
+<body>
+<main>
+  <nav class="lang-switch" aria-label="Bahasa"><a href="../index.html" hreflang="es" lang="es">Español</a> · <a href="../en/index.html" hreflang="en" lang="en">English</a> · <a href="../pt/index.html" hreflang="pt" lang="pt">Português</a> · <a href="../fr/index.html" hreflang="fr" lang="fr">Français</a> · <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="../id/index.html" hreflang="id" lang="id">Bahasa Indonesia</a> · <span>Bahasa Melayu</span> · <a href="../tl/index.html" hreflang="tl" lang="tl">Filipino</a> · <a href="../sw/index.html" hreflang="sw" lang="sw">Kiswahili</a> · <a href="../hi/index.html" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a></nav>
+  <h1>Dasar Privasi Nando Player</h1>
+  <p class="meta">Kemas kini terakhir: 8 Disember 2026</p>
+
+  <p>Dasar ini menerangkan maklumat yang digunakan oleh <strong>Nando Player</strong> ("Aplikasi"), yang dibangunkan oleh Miguel Ángel Puertas Vélez ("kami" atau "pembangun"), apabila anda menggunakannya. Nando Player ialah pemain muzik yang berfungsi dengan fail audio yang disimpan pada peranti anda. Ia tidak memerlukan akaun dan tidak mengendalikan pelayan yang mengandungi profil pengguna atau pustaka muzik.</p>
+
+  <div class="box">Nando Player diedarkan melalui Google Play dan menggunakan perkhidmatan Google seperti AdMob, Google Play Billing dan Chromecast. Jika pada masa hadapan ia diedarkan di gedung aplikasi lain, kami akan mengemas kini dasar ini terlebih dahulu untuk menerangkan perkhidmatan yang digunakan di sana.</div>
+
+  <h2>1. Maklumat yang TIDAK Kami Kumpulkan</h2>
+  <p>Kami tidak meminta anda membuat akaun Nando Player dan kami tidak meminta secara langsung nama, alamat e-mel, nombor telefon, dokumen pengenalan atau butiran perbankan anda. Kami tidak mempunyai akses jauh kepada fail muzik atau lirik anda. Pustaka, senarai main, kegemaran, carian terkini, imej atau GIF tersuai, penyesuaian Editor Tag (tajuk, artis, album, genre, tahun, nombor trek, kulit album dan avatar artis), tetapan, sejarah main balik, lirik yang dibaca daripada metadata atau fail tempatan, dan statistik pendengaran anda ("Ringkasan Anda" dan "Imbasan Sejarah Saya") disimpan secara tempatan dan tidak dihantar ke pelayan kami. Selain itu, apabila anda menggunakan <strong>Mod Parti (Sistem Bunyi)</strong> atau <strong>Chromecast</strong> secara sukarela, penstriman audio dan penyegerakan berlaku secara eksklusif dalam rangkaian Wi-Fi tempatan atau Hotspot mudah alih anda sendiri, dan tidak sekali-kali melalui pelayan Nando Player atau internet.</p>
+  <p>Penyedia pengiklanan dan pengebilan yang diterangkan dalam Seksyen 4 boleh memproses pengecam, maklumat teknikal, interaksi iklan dan data pembelian untuk menyediakan perkhidmatan mereka. Nando Player tidak sekali-kali meminta kebenaran lokasi dan tidak menghantar koordinat GPS dalam apa jua keadaan, termasuk semasa menemui bilik Mod Parti yang berdekatan (yang hanya bergantung pada penemuan rangkaian tempatan atau kod bilik).</p>
+
+  <h2>2. Kebenaran yang Diminta oleh Aplikasi</h2>
+  <table>
+    <tr><th>Kebenaran</th><th>Tujuan Penggunaan</th></tr>
+    <tr><td>Audio / storan media</td><td>Untuk membaca fail muzik yang sedia ada pada peranti anda supaya ia boleh disenaraikan dan dimainkan. Aplikasi tidak sekali-kali memuat naik fail ini ke mana-mana.</td></tr>
+    <tr><td>Pemberitahuan / perkhidmatan latar depan</td><td>Untuk memaparkan kawalan main balik dalam bidai pemberitahuan dan pada skrin kunci semasa anda mendengar muzik.</td></tr>
+    <tr><td>Bluetooth</td><td>Untuk membolehkan kawalan main balik daripada fon kepala atau pembesar suara Bluetooth dan Android Auto.</td></tr>
+    <tr><td>Pengecaman aktiviti (Android 10+)</td><td>Digunakan hanya oleh Mod Larian (ciri pilihan) untuk mengira langkah anda dan menganggarkan jarak yang dilalui semasa berlari sambil mendengar muzik. Data ini diproses dan disimpan hanya pada peranti anda dan tidak sekali-kali dihantar ke mana-mana pelayan.</td></tr>
+    <tr><td>Pemilih imej, galeri dan fail</td><td>Untuk membolehkan anda memilih imej tempatan daripada galeri bagi menetapkan kulit album tersuai pada lagu atau senarai main, avatar pada artis melalui Editor Tag, atau menyesuaikan maskot visual, serta memilih fail lirik tempatan (seperti <code>.lrc</code>) atau folder untuk penapis pustaka (Nando Pro). Semuanya diproses hanya pada telefon anda dan tidak sekali-kali dihantar melalui internet.</td></tr>
+    <tr><td>Getaran</td><td>Untuk memberikan maklum balas haptik pada kawalan dan tetapan kebolehaksesan.</td></tr>
+    <tr><td>Rangkaian tempatan, status Wi-Fi &amp; Multicast</td><td>Digunakan oleh <strong>Mod Parti (Sistem Bunyi)</strong> untuk menemui bilik berdekatan dalam rangkaian Wi-Fi atau Hotspot mudah alih yang sama, mengekalkan sambungan berkependaman rendah, dan menstrim audio serta denyut penyegerakan buat sementara waktu hanya dalam rangkaian tempatan anda; juga digunakan oleh <strong>Chromecast</strong> dan untuk perkhidmatan pihak ketiga yang diterangkan dalam Seksyen 4 (iklan, pembelian, fon dan kemas kini gedung).</td></tr>
+    <tr><td>Kekalkan peranti berjaga (Wake Lock)</td><td>Menghalang sistem daripada menggantung main balik di latar belakang atau memutuskan Wi-Fi semasa sesi Mod Larian atau Mod Parti yang aktif.</td></tr>
+    <tr><td>Audio USB (DAC luaran)</td><td>Sokongan pilihan untuk mengesan dan memainkan audio melalui penukar DAC USB luaran atau antara muka audio USB yang disambungkan ke peranti anda.</td></tr>
+  </table>
+
+  <h2>3. Data yang Disimpan Secara Tempatan pada Peranti Anda</h2>
+  <p>Aplikasi menyimpan, hanya pada telefon anda, data yang diperlukan untuk ciri-cirinya: lagu kegemaran, senarai main, carian terkini, imej atau GIF yang anda pilih, penyesuaian metadata Editor Tag (tajuk, artis, album, genre, tahun, nombor trek, kulit album tersuai dan avatar yang ditetapkan), tetapan penyama, tema visual, penapis pustaka, lirik yang diekstrak secara tempatan daripada metadata lagu anda atau fail tempatan (seperti fail <code>.lrc</code>) yang anda urus, cache bentuk gelombang, dan sejarah main balik yang digunakan untuk menjana "Ringkasan Anda" dan "Imbasan Sejarah Saya". Jika anda menggunakan Mod Larian, Aplikasi juga menyimpan secara tempatan tempoh sesi, langkah, jarak dan anggaran kalori.</p>
+  <p>Aplikasi juga menyimpan secara tempatan dalam keutamaan peranti anda: pengecam teknikal tanpa nama yang rawak untuk mengelakkan pendua semasa sambungan semula dalam <strong>Mod Parti</strong> (dalam mod tetamu, penyegerakan akustik berlaku secara automatik, dan audio yang distrim, kulit album serta lirik tempatan pilihan diproses secara sementara sepenuhnya dalam memori di bawah dasar <code>no-store</code> dan tidak sekali-kali dimuat turun atau disimpan dalam pangkalan data atau storan peranti tetamu), keutamaan menu <strong>Kebolehaksesan</strong> anda (audio mono, imbangan Kiri/Kanan, penguat kejelasan vokal, kawalan besar, gerak isyarat skrin penuh, maklum balas haptik, pengumum trek suara, kontras tinggi, teks lebih besar dan pengurangan gerakan), serta penanda keadaan Aplikasi tempatan (cap masa tamat tempoh bagi faedah yang diperoleh secara sukarela melalui iklan berganjaran —pas 4 jam tanpa sepanduk iklan, buka kunci tema selama 24 jam dan sesi Mod Larian selama 2 jam—, keadaan kempen visual bermusim, keadaan gesaan penilaian, versi terma undang-undang yang diterima dan—jika berkenaan—penanda teknikal minimum kumpulan umur untuk pematuhan beserta cap masanya supaya perlindungan iklan kekal aktif walaupun di luar talian, tanpa menyimpan tarikh lahir atau dokumen pengenalan). Apabila anda memilih untuk berkongsi kad daripada "Ringkasan Anda", "Imbasan Sejarah Saya" atau sejarah Mod Larian, Aplikasi menjana imej PNG buat sementara waktu dalam cache tempatan untuk diserahkan kepada helaian perkongsian sistem Android. Nando Player tidak menghantar sebarang kandungan ini ke pelayan luaran atau kepada penyedia pengiklanan atau pengebilan.</p>
+  <p>Anda boleh memadam maklumat ini dengan mengosongkan data aplikasi Nando Player dalam tetapan Android atau dengan menyahpasang Aplikasi. Sesetengah ciri juga membolehkan datanya dikosongkan terus di dalam Aplikasi.</p>
+
+  <h2>4. Perkhidmatan Pihak Ketiga dan Ciri Rangkaian Tempatan</h2>
+  <p>Aplikasi menggunakan penyedia dan ciri rangkaian tempatan berikut. Setiap penyedia luaran memproses maklumat di bawah terma dan dasar privasinya sendiri:</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.1 Google AdMob (pengiklanan)</h2>
+  <p>Versi percuma memaparkan iklan yang disampaikan oleh Google AdMob: sepanduk iklan dan, secara pilihan, iklan berganjaran yang anda pilih untuk ditonton. AdMob boleh memproses ID pengiklanan, alamat IP, butiran peranti dan sistem pengendalian, maklumat asas Aplikasi dan interaksi iklan anda untuk memaparkan iklan, mengukur prestasi, mencegah penipuan dan—jika anda telah memberikan persetujuan—memperibadikan iklan. Muzik, senarai main, kegemaran dan sesi Mod Larian anda tidak sekali-kali dikongsi dengan AdMob.</p>
+  <p>Jika dikehendaki oleh undang-undang yang terpakai (seperti di Switzerland, Brazil dan negeri tertentu di AS), Aplikasi memaparkan borang persetujuan atau pilihan privasi Google (UMP) sebelum atau semasa penggunaan Aplikasi, membolehkan anda memilih atau mengemas kini keutamaan anda daripada tetapan Aplikasi apabila tersedia. Selain itu, apabila Google Play memberi isyarat bahawa pengguna ialah kanak-kanak bawah umur atau berada dalam bidang kuasa yang mewajibkan perkongsian isyarat umur dan pengesahannya masih belum selesai, Nando Player secara automatik menggunakan layanan terhad umur AdMob (<code>AgeRestrictedTreatment</code>), menguatkuasakan penarafan kandungan iklan maksimum yang sesuai dengan umur (<code>G</code> atau <code>PG</code> mengikut kesesuaian) dan melumpuhkan pengiklanan yang diperibadikan. Anda juga boleh mengehadkan pemperibadian iklan dalam tetapan peranti anda (Tetapan → Google → Iklan). Maklumat lanjut: <a href="https://policies.google.com/technologies/ads?hl=ms" target="_blank" rel="noopener">Dasar Iklan Google</a> dan <a href="https://support.google.com/admob/answer/10502938?hl=ms" target="_blank" rel="noopener">Dasar Privasi Penerbit AdMob</a>.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.2 Google Play Billing (pembelian Nando Pro)</h2>
+  <p>Jika anda membeli "Nando Pro", transaksi diproses oleh <strong>Google Play Billing</strong>. Kami tidak menerima atau menyimpan nombor kad atau butiran akaun bank anda. Aplikasi menyemak status pembelian dengan Google Play secara berkala (termasuk pengesahan tandatangan kriptografi secara tempatan) dan menyimpan kelayakan secara tempatan untuk membuka kunci ciri yang berkaitan. Jika Google Play mengesahkan bahawa sesuatu pembelian telah dibayar balik, dibatalkan atau ditarik balik, Aplikasi secara automatik mengalih keluar akses Nando Pro dan menetapkan semula penapis pustaka eksklusif; ralat sementara di luar talian tidak membatalkan status yang disimpan dalam cache.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.3 Google Fonts (tipografi)</h2>
+  <p>Aplikasi mungkin memuat turun fon tertentu daripada pelayan Google pada kali pertama fon itu diperlukan untuk memaparkan tema visual. Google menerima permintaan rangkaian tersebut, termasuk alamat IP anda dan butiran teknikal sambungan, tetapi Nando Player tidak menyertakan muzik anda atau sebarang kandungan tempatan Aplikasi yang lain dalam permintaan itu.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.4 Chromecast</h2>
+  <p>Jika anda memilih untuk menghantar muzik anda ke Chromecast atau peranti lain yang serasi dengan Google Cast, Aplikasi menjalankan pelayan tempatan kecil buat sementara waktu yang hanya boleh diakses dalam rangkaian Wi-Fi anda sendiri untuk menstrim fail yang sedang dimainkan. Pelayan ini ditutup apabila penghantaran tamat. Fail tersebut tidak sekali-kali melalui pelayan Nando Player.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.5 Mod Parti — Audio Dikongsi dalam Rangkaian Tempatan (Wi-Fi / Hotspot)</h2>
+  <p><strong>Mod Parti (Sistem Bunyi)</strong> membolehkan anda menyambungkan hingga <strong>4 peranti</strong> dalam rangkaian Wi-Fi tempatan atau Hotspot mudah alih yang sama (<strong>1 Hos dengan Nando Pro dan hingga 3 pembesar suara tetamu</strong> dalam mod percuma baca sahaja) untuk memainkan trek audio semasa Hos secara serentak.</p>
+  <p>Selagi bilik kekal aktif, peranti yang mengambil bahagian bertukar maklumat teknikal berikut buat sementara waktu, hanya dalam rangkaian tempatan anda:</p>
+  <ul>
+    <li>nama model peranti Android (pengeluar dan model), alamat IP tempatan, port dan kod/PIN bilik sementara;</li>
+    <li>pengumuman penemuan UDP tempatan pada rangkaian Wi-Fi atau Hotspot (nama hos, kod bilik, bilangan tetamu dan tajuk trek semasa) untuk memaparkan bilik berdekatan;</li>
+    <li>penunjuk teknikal tempatan bagi keupayaan perkakasan (penanda peranti peringkat rendah yang ditentukan daripada RAM yang tersedia dan bilangan teras CPU) serta denyut kependaman/jam berkala (<code>PING</code>/<code>PONG</code>) untuk mengekalkan penyegerakan; dan</li>
+    <li>metadata asas trek semasa (tajuk, artis, album, tempoh dan format), imej kulit album yang dikecilkan (hingga 256×256 px), penstriman sementara fail audio semasa dan—apabila fail Hos sudah mengandungi lirik terbenam atau fail <code>.lrc</code> tempatan—paparan lirik baca sahaja atas permintaan (dihadkan kepada 128 KB), semuanya dilindungi oleh token sementara bagi setiap trek dan pengepala <code>no-store</code> (tanpa memuat turun, menyalin atau menyimpan apa-apa secara kekal pada telefon tetamu).</li>
+  </ul>
+  <p>Tiada fail, metadata atau data Mod Parti yang melalui pelayan Nando Player atau dihantar melalui internet. Pelayan HTTP/WebSocket sementara milik Hos ditutup dan memorinya dikosongkan sebaik sahaja anda menutup bilik atau Aplikasi. <strong>Notis privasi rangkaian tempatan:</strong> oleh sebab komunikasi tempatan berlaku terus melalui Wi-Fi atau Hotspot anda tanpa penyulitan TLS bagi mengutamakan kependaman rendah, peranti lain yang disambungkan ke rangkaian tempatan yang sama mungkin dapat mengesan pengumuman penemuan UDP bilik tersebut; oleh itu, kami mengesyorkan agar Mod Parti digunakan hanya pada rangkaian Wi-Fi peribadi yang dipercayai atau Hotspot peribadi anda sendiri.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.6 Kemas Kini Gedung, Teks-ke-Pertuturan (TTS) Sistem dan Perkongsian</h2>
+  <ul>
+    <li><strong>Kemas Kini Dalam Aplikasi Google Play:</strong> Aplikasi menggunakan API rasmi Google Play untuk menyemak sama ada versi yang lebih baharu tersedia dan menawarkan kemas kini fleksibel; permintaan itu dikendalikan terus oleh Google Play di bawah dasar Google.</li>
+    <li><strong>Google Play Age Signals API:</strong> hanya di bidang kuasa yang dikehendaki oleh undang-undang tempatan (seperti California, Brazil dan negeri atau negara lain yang mempunyai undang-undang perlindungan kanak-kanak), Aplikasi membuat pertanyaan kepada API rasmi Google Play tentang ciri umur yang berkenaan dan, jika dikehendaki, julat umur pengguna yang diberikan oleh Google Play (tanpa mengakses tarikh lahir, nama atau dokumen pengenalan), semata-mata untuk mematuhi undang-undang dan menggunakan tetapan pengiklanan dan persetujuan yang sesuai dengan umur.</li>
+    <li><strong>Teks-ke-Pertuturan (TTS) Sistem:</strong> pengumuman suara Mod Larian dan Pengumum Trek Suara dalam Kebolehaksesan hanya menghantar teks pengumuman (masa/jarak yang telah berlalu atau tajuk dan artis trek) kepada enjin teks-ke-pertuturan yang dikonfigurasikan pada peranti Android anda, yang beroperasi di bawah dasar penyedia yang dipilih dalam tetapan telefon anda.</li>
+    <li><strong>Perkongsian kad:</strong> apabila anda memilih untuk berkongsi imej daripada "Ringkasan Anda", "Imbasan Sejarah Saya" atau sejarah Mod Larian, fail PNG sementara dipindahkan hanya kepada aplikasi luaran yang anda pilih melalui helaian perkongsian Android, tertakluk pada dasar privasi aplikasi tersebut.</li>
+  </ul>
+
+  <div class="box">Ringkasnya: kami tidak mengendalikan pelayan sendiri yang mengandungi akaun pengguna atau pustaka muzik. Data hanya keluar dari peranti anda apabila diperlukan untuk ciri pengiklanan, pengebilan, muat turun fon, kemas kini gedung atau rangkaian tempatan yang diterangkan di atas. Muzik, senarai main, kegemaran dan sesi Mod Larian anda kekal pada peranti anda atau, bagi Chromecast dan Mod Parti, hanya dalam rangkaian Wi-Fi tempatan atau Hotspot anda.</div>
+
+  <h2>5. Pemindahan Data Antarabangsa</h2>
+  <p>Google mengendalikan infrastruktur global. Bergantung pada negara atau rantau anda, data teknikal, pengiklanan dan transaksi yang diterangkan dalam dasar ini mungkin diproses atau disimpan di negara selain negara anda. Penyedia tersebut menentukan lokasi pemprosesan mereka dan menggunakan perlindungan yang ditetapkan dalam dasar dan perjanjian mereka. Nando Player tidak membuat pemindahan antarabangsa bagi pustaka muzik anda atau sebarang data lain yang disimpan secara eksklusif pada peranti anda.</p>
+  <p>Butiran pemindahan ke luar negara (termasuk maklumat yang dikehendaki oleh sesetengah undang-undang, seperti Akta Perlindungan Maklumat Peribadi Korea Selatan):</p>
+  <ul data-section="transfer-details">
+    <li><strong>Penerima:</strong> Google LLC dan syarikat sekutunya (1600 Amphitheatre Parkway, Mountain View, CA 94043, Amerika Syarikat).</li>
+    <li><strong>Negara:</strong> Amerika Syarikat dan negara lain tempat Google mempunyai infrastruktur.</li>
+    <li><strong>Data:</strong> ID pengiklanan, alamat IP, butiran peranti dan sistem pengendalian, maklumat asas Aplikasi, interaksi iklan, data pembelian Nando Pro dan, jika berkenaan, julat umur yang diberikan oleh Google Play.</li>
+    <li><strong>Tujuan:</strong> memaparkan dan mengukur iklan, mencegah penipuan, memproses dan mengesahkan pembelian, memuat turun fon, menawarkan kemas kini Aplikasi dan menggunakan perlindungan umur yang diterangkan dalam Seksyen 4.</li>
+    <li><strong>Bila dan bagaimana:</strong> melalui internet, menerusi perkhidmatan Google yang terbina dalam Aplikasi, apabila anda menggunakan ciri tersebut (contohnya, apabila iklan dimuatkan atau semasa membeli Nando Pro).</li>
+    <li><strong>Penyimpanan:</strong> bagi tempoh yang ditetapkan oleh dasar Google dan dikehendaki oleh undang-undang.</li>
+    <li><strong>Cara menolak:</strong> anda boleh mengehadkan pemperibadian iklan melalui pilihan privasi Aplikasi dan tetapan peranti anda, atau tidak menggunakan ciri berkaitan (contohnya, tidak membeli Nando Pro). Sebahagian pemindahan ini diperlukan supaya versi percuma yang disokong iklan berfungsi; jika anda tidak bersetuju, anda boleh berhenti menggunakan dan menyahpasang Aplikasi.</li>
+  </ul>
+
+  <h2>6. Privasi Kanak-kanak</h2>
+  <p>Nando Player tidak ditujukan kepada kanak-kanak, dan kami tidak dengan sengaja meminta atau mengumpulkan maklumat pengenalan peribadi daripada kanak-kanak bawah umur. Untuk mematuhi undang-undang serantau perlindungan kanak-kanak yang terpakai pada gedung aplikasi (termasuk, antara lain, AB 1043 California, HB 161 Alabama dan ECA Digital Brazil —Undang-undang No. 15.211/2025—), Aplikasi mungkin menerima isyarat julat umur yang memelihara privasi terus daripada Google Play melalui <strong>Play Age Signals API</strong>, dan menggunakannya semata-mata untuk melumpuhkan pengiklanan yang diperibadikan atau pemprofilan tingkah laku serta menggunakan had kandungan dan tetapan persetujuan yang sesuai dengan umur, tanpa menyimpan tarikh lahir atau berkongsi isyarat tersebut dengan pihak ketiga yang tidak berkaitan.</p>
+
+  <h2>7. Keselamatan dan Pengekalan</h2>
+  <p>Data tempatan kekal di dalam kotak pasir (sandbox) keselamatan storan aplikasi Android sehingga anda memadamnya, mengosongkan data Aplikasi atau menyahpasang Aplikasi. Google mengekalkan maklumat yang diprosesnya bagi tempoh yang ditetapkan dalam dasarnya sendiri dan yang dikehendaki oleh undang-undang yang terpakai. Dalam <strong>Mod Parti</strong>, pelayan tempatan sementara (HTTP/WebSocket) dan penimbal audio hanya wujud selagi bilik kekal terbuka dan dikosongkan serta-merta apabila bilik ditutup; untuk melindungi privasi tempatan anda, gunakan ciri ini hanya pada rangkaian Wi-Fi peribadi yang dipercayai atau Hotspot peribadi. Kami mengambil langkah yang munasabah untuk mengehadkan maklumat yang digunakan kepada apa yang perlu bagi setiap ciri.</p>
+
+  <h2 id="rights">8. Pilihan dan Hak Anda</h2>
+  <p>Anda boleh mengawal atau memadam data anda dengan cara berikut:</p>
+  <ul>
+    <li>mengosongkan data tempatan menggunakan pilihan yang tersedia di dalam Nando Player, melalui tetapan aplikasi Android atau dengan menyahpasang Aplikasi;</li>
+    <li>menukar pilihan pemperibadian iklan anda daripada tetapan privasi Aplikasi dan tetapan peranti anda;</li>
+    <li>mengurus pembelian, pembayaran dan data berkaitan melalui akaun Google Play anda; dan</li>
+    <li>meminta maklumat, pembetulan, bantahan atau pemadaman data di bawah kawalan kami dengan menghantar e-mel ke alamat yang dinyatakan dalam Seksyen 10.</li>
+  </ul>
+  <p>Oleh sebab kami tidak menyelenggara akaun pengguna atau pelayan pengguna kami sendiri, kami biasanya tidak menyimpan data yang mengenal pasti anda. Bagi data yang dikawal terus oleh Google, anda juga perlu melaksanakan hak anda terus dengan penyedia yang berkenaan.</p>
+  <p><strong>Hak serantau:</strong> Bergantung pada negara atau negeri tempat tinggal anda (termasuk, antara lain, Amerika Syarikat, Switzerland, Brazil, Kanada, Jepun, Korea Selatan, Australia, New Zealand dan negara lain tempat Aplikasi tersedia), undang-undang tempatan yang terpakai mungkin memberi anda hak tambahan untuk mengakses, membetulkan, memadam, memindahkan, membantah atau menarik balik persetujuan bagi pemprosesan data atau pengiklanan yang diperibadikan. Anda boleh melaksanakan pilihan ini melalui kawalan privasi dalam Aplikasi (apabila tersedia), tetapan peranti dan gedung aplikasi anda, atau dengan menghubungi kami di alamat e-mel dalam Seksyen 10.</p>
+
+  <h2>9. Perubahan pada Dasar Ini</h2>
+  <p>Jika kami mengemas kini dasar ini, kami akan menerbitkan versi yang dikemas kini di halaman ini beserta tarikh semakan yang berkaitan.</p>
+  <p>Dasar ini tersedia dalam beberapa bahasa. Versi bahasa Sepanyol ialah versi asal; terjemahan disediakan untuk kemudahan anda. Sekiranya terdapat percanggahan antara versi, versi bahasa Sepanyol akan diguna pakai, kecuali jika undang-undang negara anda menetapkan sebaliknya.</p>
+
+  <h2>10. Hubungi Kami</h2>
+  <p>Nando Player ditawarkan oleh pihak bertanggungjawab dan pembangun berikut:</p>
+  <ul>
+    <li><strong>Jenis:</strong> pembangun individu.</li>
+    <li><strong>Nama:</strong> Miguel Ángel Puertas Vélez.</li>
+    <li><strong>Alamat:</strong> Alborada de Monjas, calle Juan de Aragón 9C, Quito, Pichincha, Ecuador.</li>
+    <li><strong>E-mel:</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>.</li>
+    <li><strong>Telefon:</strong> <a href="tel:+593978682525">+593 97 868 2525</a>.</li>
+    <li><strong>Pegawai perlindungan data peribadi:</strong> Miguel Ángel Puertas Vélez (<a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>).</li>
+  </ul>
+  <p>Anda boleh menggunakan butiran hubungan ini untuk sebarang pertanyaan mengenai dasar ini, pengendalian data peribadi, Nando Player atau Nando Pro.</p>
+
+  <footer>Nando Player — Dasar Privasi · Lihat juga <a href="terms.html">Terma dan Syarat</a></footer>
+</main>
+</body>
+</html>

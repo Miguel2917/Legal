@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sera ya Faragha — Nando Player</title>
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --ink: #201c26;
+    --ink-dim: #57505f;
+    --rule: #e4ddd0;
+    --accent: #6b2545;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17151b;
+      --ink: #eee9e2;
+      --ink-dim: #a79fb0;
+      --rule: #37313f;
+      --accent: #d68fb0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 6px;
+    line-height: 1.2;
+  }
+  .meta {
+    color: var(--ink-dim);
+    font-size: 14px;
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 18px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+  p, li { font-size: 15.5px; color: var(--ink); }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+  .box {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    font-size: 14.5px;
+    color: var(--ink-dim);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    margin: 16px 0;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  th { color: var(--ink-dim); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--ink-dim);
+    font-size: 13px;
+  }
+  footer a { color: var(--ink-dim); text-decoration: underline; }
+  .lang-switch { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13.5px; color: var(--ink-dim); margin: 0 0 20px; }
+  .lang-switch span { font-weight: 600; color: var(--ink); }
+  .lang-switch a { text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+</style>
+<link rel="alternate" hreflang="es" href="https://miguel2917.github.io/Legal/">
+<link rel="alternate" hreflang="en" href="https://miguel2917.github.io/Legal/en/">
+<link rel="alternate" hreflang="pt" href="https://miguel2917.github.io/Legal/pt/">
+<link rel="alternate" hreflang="fr" href="https://miguel2917.github.io/Legal/fr/">
+<link rel="alternate" hreflang="de" href="https://miguel2917.github.io/Legal/de/">
+<link rel="alternate" hreflang="id" href="https://miguel2917.github.io/Legal/id/">
+<link rel="alternate" hreflang="ms" href="https://miguel2917.github.io/Legal/ms/">
+<link rel="alternate" hreflang="tl" href="https://miguel2917.github.io/Legal/tl/">
+<link rel="alternate" hreflang="sw" href="https://miguel2917.github.io/Legal/sw/">
+<link rel="alternate" hreflang="hi" href="https://miguel2917.github.io/Legal/hi/">
+<link rel="alternate" hreflang="ja" href="https://miguel2917.github.io/Legal/ja/">
+<link rel="alternate" hreflang="ko" href="https://miguel2917.github.io/Legal/ko/">
+<link rel="alternate" hreflang="x-default" href="https://miguel2917.github.io/Legal/en/">
+</head>
+<body>
+<main>
+  <nav class="lang-switch" aria-label="Lugha"><a href="../index.html" hreflang="es" lang="es">Español</a> · <a href="../en/index.html" hreflang="en" lang="en">English</a> · <a href="../pt/index.html" hreflang="pt" lang="pt">Português</a> · <a href="../fr/index.html" hreflang="fr" lang="fr">Français</a> · <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="../id/index.html" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../ms/index.html" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="../tl/index.html" hreflang="tl" lang="tl">Filipino</a> · <span>Kiswahili</span> · <a href="../hi/index.html" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a></nav>
+  <h1>Sera ya Faragha ya Nando Player</h1>
+  <p class="meta">Ilisasishwa mwisho: 8 Desemba 2026</p>
+
+  <p>Sera hii inaeleza ni taarifa gani <strong>Nando Player</strong> ("Programu"), iliyotengenezwa na Miguel Ángel Puertas Vélez ("sisi" au "msanidi programu"), inatumia unapoitumia. Nando Player ni kicheza muziki kinachofanya kazi na faili za sauti zilizohifadhiwa kwenye kifaa chako. Haihitaji akaunti na haiendeshi seva yenye wasifu wa watumiaji au maktaba za muziki.</p>
+
+  <div class="box">Nando Player inasambazwa kupitia Google Play na inatumia huduma za Google kama AdMob, Google Play Billing na Chromecast. Ikiwa itasambazwa katika maduka mengine ya programu siku zijazo, tutasasisha sera hii kabla ya hapo ili kueleza huduma zitakazotumika huko.</div>
+
+  <h2>1. Taarifa Ambazo HATUKUSANYI</h2>
+  <p>Hatukuombi uunde akaunti ya Nando Player na hatuombi moja kwa moja jina lako, anwani ya barua pepe, nambari ya simu, hati ya utambulisho au maelezo ya benki. Hatuna ufikiaji wa mbali wa faili zako za muziki au maneno ya nyimbo. Maktaba yako, orodha za nyimbo, vipendwa, utafutaji wa hivi karibuni, picha au GIF maalum, mabadiliko uliyofanya kwa Kihariri cha lebo (kichwa, msanii, albamu, aina, mwaka, nambari ya wimbo, jalada la albamu na avatari za wasanii), mipangilio, historia ya uchezaji, maneno ya nyimbo yaliyosomwa kutoka kwenye metadata au faili za ndani, na takwimu za usikilizaji ("Muhtasari Wako" na "Muhtasari Wangu wa Kihistoria") huhifadhiwa kwenye kifaa chako pekee na hazitumwi kwenye seva zetu. Zaidi ya hayo, unapotumia kwa hiari <strong>Hali ya Sherehe (Mfumo wa Sauti)</strong> au <strong>Chromecast</strong>, utiririshaji wa sauti na usawazishaji hufanyika ndani ya mtandao wako wa Wi-Fi wa ndani au Hotspot ya simu pekee, kamwe si kupitia seva za Nando Player wala intaneti.</p>
+  <p>Watoa huduma za matangazo na malipo waliotajwa katika Sehemu ya 4 wanaweza kuchakata vitambulisho, taarifa za kiufundi, mwingiliano na matangazo na data ya ununuzi ili kutoa huduma zao. Nando Player kamwe haiombi ruhusa ya mahali na haitumi viwianishi vya GPS kwa hali yoyote, ikiwemo wakati wa kutafuta vyumba vya Hali ya Sherehe vilivyo karibu (hili hutegemea tu utafutaji kwenye mtandao wa ndani au Msimbo wa Chumba).</p>
+
+  <h2>2. Ruhusa Zinazoombwa na Programu</h2>
+  <table>
+    <tr><th>Ruhusa</th><th>Inatumika kwa nini</th></tr>
+    <tr><td>Hifadhi ya sauti / midia</td><td>Kusoma faili za muziki ambazo tayari ziko kwenye kifaa chako ili ziorodheshwe na kuchezwa. Programu kamwe haipakii faili hizi popote.</td></tr>
+    <tr><td>Arifa / huduma ya mbele</td><td>Kuonyesha vidhibiti vya uchezaji kwenye paneli ya arifa na skrini iliyofungwa unaposikiliza muziki.</td></tr>
+    <tr><td>Bluetooth</td><td>Kuwezesha udhibiti wa uchezaji kutoka kwenye vipokea sauti au spika za Bluetooth na Android Auto.</td></tr>
+    <tr><td>Utambuzi wa shughuli za mwili (Android 10+)</td><td>Hutumika tu na Hali ya Kukimbia (kipengele cha hiari) kuhesabu hatua zako na kukadiria umbali uliokimbia ukiwa na muziki. Data hii huchakatwa na kuhifadhiwa kwenye kifaa chako pekee — kamwe haitumwi kwenye seva yoyote.</td></tr>
+    <tr><td>Kichagua picha, matunzio na faili</td><td>Kukuwezesha kuchagua picha za ndani kutoka kwenye matunzio yako ili kuweka majalada maalum kwenye nyimbo au orodha za nyimbo, avatari kwa wasanii kupitia Kihariri cha lebo, au kubinafsisha mhusika wa mwonekano, pamoja na kuchagua faili za ndani za maneno ya nyimbo (kama <code>.lrc</code>) au folda za vichujio vya maktaba (Nando Pro). Kila kitu huchakatwa kwenye simu yako pekee na kamwe hakitumwi kupitia intaneti.</td></tr>
+    <tr><td>Mtetemo</td><td>Kutoa mrejesho wa mguso kwenye vidhibiti na mipangilio ya ufikivu.</td></tr>
+    <tr><td>Mtandao wa ndani, hali ya Wi-Fi na Multicast</td><td>Hutumiwa na <strong>Hali ya Sherehe (Mfumo wa Sauti)</strong> kutafuta vyumba vilivyo karibu ndani ya mtandao uleule wa Wi-Fi au Hotspot ya simu, kudumisha muunganisho wenye ucheleweshaji mdogo, na kutuma kwa muda sauti na ishara za usawazishaji ndani ya mtandao wako wa ndani pekee; pia hutumiwa na <strong>Chromecast</strong> na huduma za wahusika wengine zilizoelezwa katika Sehemu ya 4 (matangazo, ununuzi, fonti na masasisho ya duka).</td></tr>
+    <tr><td>Kuweka kifaa macho (Wake Lock)</td><td>Huzuia mfumo kusimamisha uchezaji wa chinichini au kukata Wi-Fi wakati kipindi cha Hali ya Kukimbia au Hali ya Sherehe kinaendelea.</td></tr>
+    <tr><td>Sauti ya USB (DAC ya nje)</td><td>Usaidizi wa hiari wa kutambua na kucheza sauti kupitia vigeuzi vya DAC vya USB vya nje au violesura vya sauti vya USB vilivyounganishwa kwenye kifaa chako.</td></tr>
+  </table>
+
+  <h2>3. Data Inayohifadhiwa Ndani ya Kifaa Chako</h2>
+  <p>Programu huhifadhi, kwenye simu yako pekee, data inayohitajika kwa vipengele vyake: nyimbo unazozipenda, orodha za nyimbo, utafutaji wa hivi karibuni, picha au GIF ulizochagua, mabadiliko ya metadata kutoka kwa Kihariri cha lebo (kichwa, msanii, albamu, aina, mwaka, nambari ya wimbo, majalada maalum na avatari ulizoweka), mipangilio ya kisawazishi, mandhari ya mwonekano, vichujio vya maktaba, maneno ya nyimbo yaliyotolewa ndani ya kifaa kutoka kwenye metadata ya nyimbo zako au kutoka kwenye faili za ndani (kama faili za <code>.lrc</code>) unazozisimamia, akiba ya muundo wa mawimbi, na historia ya uchezaji inayotumika kuunda "Muhtasari Wako" na "Muhtasari Wangu wa Kihistoria". Ukitumia Hali ya Kukimbia, pia huhifadhi ndani ya kifaa muda wa kipindi, hatua, umbali na kalori zinazokadiriwa.</p>
+  <p>Programu pia huhifadhi ndani ya mapendeleo ya kifaa chako: kitambulisho cha kiufundi cha nasibu na kisichojulikana ili kuepuka miunganisho iliyorudiwa katika <strong>Hali ya Sherehe</strong> (katika hali ya mgeni, usawazishaji wa sauti hufanyika kiotomatiki, na sauti inayotiririshwa, majalada na maneno ya nyimbo ya ndani ya hiari huchakatwa kwa muda tu kwenye kumbukumbu chini ya sera ya <code>no-store</code> na kamwe hayapakuliwi wala kuhifadhiwa kwenye hifadhidata au hifadhi ya kifaa cha mgeni), mapendeleo yako ya <strong>Menyu ya Ufikivu</strong> (Sauti ya Mono, Uwiano wa Masikio, Uwazi wa Sauti ya Kuimba, vidhibiti vikubwa, ishara za skrini nzima, mrejesho wa mguso, Mtangazaji wa Sauti wa Nyimbo, utofautishaji wa juu, maandishi makubwa sana na mwendo uliopunguzwa), na viashiria vya ndani vya hali ya Programu (muda wa kuisha kwa manufaa uliyoyapata kwa hiari kwa kutazama matangazo ya zawadi —pasi ya saa 4 bila tangazo la bango, kufungua mandhari kwa saa 24 na kipindi cha saa 2 cha Hali ya Kukimbia—, hali ya kampeni za mwonekano za msimu, hali ya ombi la kukadiria, toleo la masharti ya kisheria yaliyokubaliwa, na —inapohusika— kiashiria kidogo cha kiufundi cha kundi la umri pamoja na muhuri wake wa muda kwa ajili ya kutii sheria, ili ulinzi wa matangazo uendelee kufanya kazi hata bila mtandao, bila kuhifadhi tarehe za kuzaliwa au hati za utambulisho). Unaposhiriki kadi kutoka "Muhtasari Wako", "Muhtasari Wangu wa Kihistoria" au historia ya Hali ya Kukimbia, Programu huunda kwa muda picha ya PNG kwenye akiba ya ndani ili kuikabidhi kwenye menyu ya kushiriki ya Android. Nando Player haitumi maudhui haya yoyote kwenye seva za nje au kwa watoa huduma za matangazo au malipo.</p>
+  <p>Unaweza kufuta taarifa hizi kwa kufuta data ya programu ya Nando Player katika mipangilio ya Android au kwa kuondoa Programu. Baadhi ya vipengele pia vinakuruhusu kufuta data yake moja kwa moja ndani ya Programu.</p>
+
+  <h2>4. Huduma za Wahusika Wengine na Vipengele vya Mtandao wa Ndani</h2>
+  <p>Programu hutumia watoa huduma na vipengele vya mtandao wa ndani vifuatavyo. Kila mtoa huduma wa nje huchakata taarifa kwa mujibu wa masharti na sera zake za faragha:</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.1 Google AdMob (matangazo)</h2>
+  <p>Toleo la bure huonyesha matangazo yanayotolewa na Google AdMob: bango na, kwa hiari, matangazo ya zawadi unayochagua kutazama. AdMob inaweza kuchakata kitambulisho chako cha matangazo, anwani ya IP, maelezo ya kifaa na mfumo wa uendeshaji, taarifa za msingi za Programu na mwingiliano na matangazo ili kuonyesha matangazo, kupima utendaji, kuzuia ulaghai na —ulipokubali— kubinafsisha matangazo. Muziki wako, orodha za nyimbo, vipendwa na vipindi vya Hali ya Kukimbia kamwe havishirikiwi na AdMob.</p>
+  <p>Pale sheria husika inapohitaji (kama Uswisi, Brazili na baadhi ya majimbo ya Marekani), Programu huonyesha fomu ya ridhaa au chaguo za faragha za Google (UMP) kabla au wakati wa kutumia Programu, ili uweze kuchagua au —inapopatikana— kubadilisha mapendeleo yako kutoka kwenye mipangilio ya Programu. Zaidi ya hayo, Google Play inapoashiria kuwa mtumiaji ni mtoto au yuko katika eneo lenye ulazima wa kushiriki ishara za umri na uthibitishaji bado haujakamilika, Nando Player hutumia kiotomatiki utaratibu wa AdMob wa vizuizi vya umri (<code>AgeRestrictedTreatment</code>), huweka kiwango cha juu cha maudhui ya matangazo kinachofaa umri (<code>G</code> au <code>PG</code> kulingana na hali) na huzima matangazo yaliyobinafsishwa. Unaweza pia kupunguza ubinafsishaji wa matangazo katika mipangilio ya kifaa chako (Mipangilio → Google → Matangazo). Maelezo zaidi: <a href="https://policies.google.com/technologies/ads?hl=sw" target="_blank" rel="noopener">Sera ya Matangazo ya Google</a> na <a href="https://support.google.com/admob/answer/10502938?hl=sw" target="_blank" rel="noopener">Sera za Faragha kwa Wachapishaji wa AdMob</a>.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.2 Google Play Billing (ununuzi wa Nando Pro)</h2>
+  <p>Ukinunua "Nando Pro", muamala huchakatwa na <strong>Google Play Billing</strong>. Hatupokei wala kuhifadhi nambari ya kadi yako au maelezo ya akaunti yako ya benki. Programu hukagua mara kwa mara hali ya ununuzi kupitia Google Play (ikiwemo uthibitishaji wa ndani wa sahihi ya kriptografia) na huhifadhi haki ya ununuzi ndani ya kifaa ili kufungua vipengele husika. Google Play ikithibitisha kuwa ununuzi umerejeshewa pesa, umeghairiwa au umebatilishwa, Programu huondoa kiotomatiki ufikiaji wa Nando Pro na kuweka upya vichujio vya kipekee vya maktaba; hitilafu za muda za kukosa mtandao hazibatilishi hali iliyohifadhiwa.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.3 Google Fonts (fonti)</h2>
+  <p>Programu inaweza kupakua baadhi ya fonti kutoka kwenye seva za Google mara ya kwanza zinapohitajika kuonyesha mandhari za mwonekano. Google hupokea ombi la mtandao, ikiwemo anwani yako ya IP na maelezo ya kiufundi ya muunganisho, lakini Nando Player haiweki muziki wako wala maudhui mengine yoyote ya ndani ya Programu kwenye ombi hilo.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.4 Chromecast</h2>
+  <p>Ukichagua kutuma muziki wako kwenye Chromecast au kifaa kingine kinachooana na Google Cast, Programu huendesha kwa muda seva ndogo ya ndani inayofikiwa tu ndani ya mtandao wako wa Wi-Fi ili kutiririsha faili unayoicheza. Seva hii huzimika utumaji unapoisha. Faili kamwe haipiti kwenye seva za Nando Player.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.5 Hali ya Sherehe — Kushiriki Sauti kwenye Mtandao wa Ndani (Wi-Fi / Hotspot)</h2>
+  <p><strong>Hali ya Sherehe (Mfumo wa Sauti)</strong> inakuwezesha kuunganisha hadi <strong>vifaa 4</strong> kwenye mtandao uleule wa Wi-Fi wa ndani au Hotspot ya simu (<strong>Mwenyeji 1 mwenye Nando Pro na hadi spika wageni 3</strong> katika hali ya bure ya kusoma tu) ili kucheza kwa wakati mmoja wimbo unaochezwa na Mwenyeji.</p>
+  <p>Chumba kikiwa hai, vifaa vinavyoshiriki hubadilishana kwa muda taarifa zifuatazo za kiufundi ndani ya mtandao wako wa ndani pekee:</p>
+  <ul>
+    <li>jina la modeli ya kifaa cha Android (mtengenezaji na modeli), anwani ya IP ya ndani, mlango na Msimbo wa Chumba/PIN wa muda;</li>
+    <li>matangazo ya ndani ya utafutaji ya UDP kwenye mtandao wa Wi-Fi au Hotspot (jina la Mwenyeji, Msimbo wa Chumba, idadi ya wageni na kichwa cha wimbo unaochezwa) ili kuonyesha vyumba vilivyo karibu;</li>
+    <li>kiashiria cha ndani cha kiufundi cha uwezo wa maunzi (kiashiria cha kifaa chenye uwezo mdogo kinachotokana na RAM inayopatikana na idadi ya viini vya CPU) na ishara za mara kwa mara za ucheleweshaji/saa (<code>PING</code>/<code>PONG</code>) ili kudumisha usawazishaji; na</li>
+    <li>metadata ya msingi ya wimbo unaochezwa (kichwa, msanii, albamu, muda na umbizo), jalada lililopunguzwa ukubwa (hadi 256×256 px), utiririshaji wa muda wa faili ya sauti inayochezwa, na —faili ya Mwenyeji ikiwa tayari ina maneno ya nyimbo yaliyopachikwa au faili ya ndani ya <code>.lrc</code>— kuonyesha maneno ya nyimbo kwa kusoma tu yanapoombwa (hadi KB 128), yote yakilindwa na tokeni ya muda kwa kila wimbo na kichwa cha <code>no-store</code> (bila kupakua, kunakili au kuhifadhi kitu chochote kwa kudumu kwenye simu ya mgeni).</li>
+  </ul>
+  <p>Hakuna faili, metadata au data ya Hali ya Sherehe inayopita kwenye seva za Nando Player au kutumwa kupitia intaneti. Seva ya muda ya HTTP/WebSocket ya Mwenyeji huzimika na kufuta kumbukumbu yake mara tu unapofunga chumba au Programu. <strong>Ilani ya faragha ya mtandao wa ndani:</strong> kwa kuwa mawasiliano ya ndani hufanyika moja kwa moja kupitia Wi-Fi au Hotspot yako bila usimbaji fiche wa TLS ili kutanguliza ucheleweshaji mdogo, vifaa vingine vilivyounganishwa kwenye mtandao uleule wa ndani vinaweza kugundua matangazo ya utafutaji ya UDP ya chumba; kwa hiyo tunapendekeza kutumia Hali ya Sherehe tu kwenye mitandao ya Wi-Fi ya faragha unayoiamini au Hotspot yako binafsi.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.6 Masasisho ya Duka, Maandishi-kwa-Sauti (TTS) ya Mfumo na Kushiriki</h2>
+  <ul>
+    <li><strong>Masasisho ya Ndani ya Programu ya Google Play:</strong> Programu hutumia API rasmi ya Google Play kuangalia kama kuna toleo jipya na kutoa masasisho yanayonyumbulika; ombi hilo hushughulikiwa moja kwa moja na Google Play kwa mujibu wa sera za Google.</li>
+    <li><strong>Google Play Age Signals API:</strong> katika maeneo ambayo sheria ya ndani inahitaji pekee (kama California, Brazili na majimbo au nchi nyingine zenye sheria za kulinda watoto), Programu huuliza API rasmi ya Google Play kuhusu vipengele vinavyohusika vya umri na —inapohitajika— kundi la umri la mtumiaji linalotolewa na Google Play (bila kufikia tarehe za kuzaliwa, majina au hati za utambulisho), kwa ajili ya kutii sheria tu na kutumia mipangilio ya matangazo na ridhaa inayofaa umri.</li>
+    <li><strong>Maandishi-kwa-Sauti (TTS) ya mfumo:</strong> matangazo ya sauti ya Hali ya Kukimbia na "Mtangazaji wa Sauti wa Nyimbo" wa Ufikivu hupitisha tu maandishi ya tangazo (muda uliopita/umbali au kichwa cha wimbo na msanii) kwenye injini ya maandishi-kwa-sauti iliyowekwa kwenye kifaa chako cha Android, inayofanya kazi kwa mujibu wa sera za mtoa huduma uliyemchagua katika mipangilio ya simu yako.</li>
+    <li><strong>Kushiriki kadi:</strong> unapochagua kushiriki picha kutoka "Muhtasari Wako", "Muhtasari Wangu wa Kihistoria" au historia ya Hali ya Kukimbia, faili ya muda ya PNG hukabidhiwa tu kwa programu ya nje unayoichagua kupitia menyu ya kushiriki ya Android, na inatawaliwa na sera ya faragha ya programu hiyo.</li>
+  </ul>
+
+  <div class="box">Kwa ufupi: hatuendeshi seva zetu wenyewe zenye akaunti za watumiaji au maktaba za muziki. Data huondoka kwenye kifaa chako tu inapohitajika kwa vipengele vya matangazo, malipo, upakuaji wa fonti, masasisho ya duka au mtandao wa ndani vilivyoelezwa hapo juu. Muziki wako, orodha za nyimbo, vipendwa na vipindi vya Hali ya Kukimbia hubaki kwenye kifaa chako au, kwa Chromecast na Hali ya Sherehe, ndani ya mtandao wako wa Wi-Fi wa ndani au Hotspot pekee.</div>
+
+  <h2>5. Uhamishaji wa Data Kimataifa</h2>
+  <p>Google inaendesha miundombinu ya kimataifa. Kulingana na nchi au eneo lako, data ya kiufundi, ya matangazo na ya miamala iliyoelezwa katika sera hii inaweza kuchakatwa au kuhifadhiwa katika nchi nyingine tofauti na yako. Watoa huduma hao huamua mahali pa kuchakata na hutumia kinga zilizowekwa katika sera na mikataba yao. Nando Player haihamishi kimataifa maktaba yako ya muziki wala data nyingine yoyote iliyohifadhiwa kwenye kifaa chako pekee.</p>
+  <p>Maelezo ya uhamishaji nje ya nchi (yakiwemo maelezo yanayotakiwa na baadhi ya sheria, kama Sheria ya Ulinzi wa Taarifa za Kibinafsi ya Korea Kusini):</p>
+  <ul data-section="transfer-details">
+    <li><strong>Mpokeaji:</strong> Google LLC na kampuni zake shirika (1600 Amphitheatre Parkway, Mountain View, CA 94043, Marekani).</li>
+    <li><strong>Nchi:</strong> Marekani na nchi nyingine ambako Google ina miundombinu.</li>
+    <li><strong>Data:</strong> kitambulisho cha matangazo, anwani ya IP, maelezo ya kifaa na mfumo wa uendeshaji, taarifa za msingi za Programu, mwingiliano na matangazo, data ya ununuzi wa Nando Pro na, inapohusika, kundi la umri linalotolewa na Google Play.</li>
+    <li><strong>Madhumuni:</strong> kuonyesha na kupima matangazo, kuzuia ulaghai, kuchakata na kuthibitisha ununuzi, kupakua fonti, kutoa masasisho ya Programu na kutumia kinga za umri zilizoelezwa katika Sehemu ya 4.</li>
+    <li><strong>Lini na vipi:</strong> kupitia intaneti, kwa huduma za Google zilizojumuishwa kwenye Programu, unapotumia vipengele hivyo (kwa mfano, tangazo linapopakiwa au unaponunua Nando Pro).</li>
+    <li><strong>Uhifadhi:</strong> kwa vipindi vilivyowekwa na sera za Google na vinavyotakiwa na sheria.</li>
+    <li><strong>Jinsi ya kukataa:</strong> unaweza kupunguza ubinafsishaji wa matangazo kupitia chaguo za faragha za Programu na mipangilio ya kifaa chako, au kutotumia kipengele husika (kwa mfano, kutonunua Nando Pro). Baadhi ya uhamishaji huu unahitajika ili toleo la bure lenye matangazo lifanye kazi; ikiwa hukubaliani, unaweza kuacha kutumia Programu na kuiondoa.</li>
+  </ul>
+
+  <h2>6. Faragha ya Watoto</h2>
+  <p>Nando Player haikulengwa kwa watoto, na hatuombi wala kukusanya kwa makusudi taarifa za kibinafsi zinazomtambulisha mtoto. Ili kutii sheria za kikanda za kulinda watoto katika maduka ya programu (zikiwemo, miongoni mwa nyingine, California AB 1043, Alabama HB 161 na ECA Digital ya Brazili —Sheria Na. 15.211/2025—), Programu inaweza kupokea ishara za kundi la umri zinazolinda faragha moja kwa moja kutoka Google Play kupitia <strong>Play Age Signals API</strong>. Huzitumia tu kuzima matangazo yaliyobinafsishwa au uchambuzi wa tabia na kutumia mipaka ya maudhui na mipangilio ya ridhaa inayofaa umri, bila kuhifadhi tarehe za kuzaliwa wala kushiriki ishara hizo na wahusika wengine wasiohusika.</p>
+
+  <h2>7. Usalama na Uhifadhi wa Data</h2>
+  <p>Data ya ndani hubaki ndani ya eneo salama la hifadhi ya programu za Android hadi utakapoifuta, kufuta data ya Programu au kuondoa Programu. Google huhifadhi taarifa inazochakata kwa vipindi vilivyowekwa katika sera zake na vinavyotakiwa na sheria husika. Katika <strong>Hali ya Sherehe</strong>, seva ya muda ya ndani (HTTP/WebSocket) na vihifadhi vya muda vya sauti hudumu tu chumba kikiwa wazi na hufutwa mara moja kinapofungwa; ili kulinda faragha yako ya ndani, tumia kipengele hiki tu kwenye mitandao ya Wi-Fi ya faragha unayoiamini au Hotspot yako binafsi. Tunachukua hatua zinazofaa ili kupunguza taarifa zinazotumiwa na kila kipengele kwa kile kinachohitajika tu.</p>
+
+  <h2 id="rights">8. Chaguo na Haki Zako</h2>
+  <p>Unaweza kudhibiti au kufuta data yako kwa njia zifuatazo:</p>
+  <ul>
+    <li>kufuta data ya ndani kwa kutumia chaguo zilizo ndani ya Nando Player, kupitia mipangilio ya programu ya Android au kwa kuondoa Programu;</li>
+    <li>kubadilisha chaguo lako la ubinafsishaji wa matangazo kutoka kwenye mipangilio ya faragha ya Programu na mipangilio ya kifaa chako;</li>
+    <li>kusimamia ununuzi, malipo na data inayohusiana kupitia akaunti yako ya Google Play; na</li>
+    <li>kuomba taarifa, marekebisho, kupinga au kufutwa kwa data iliyo chini ya udhibiti wetu kwa kutuandikia barua pepe kwenye anwani iliyoorodheshwa katika Sehemu ya 10.</li>
+  </ul>
+  <p>Kwa kuwa hatuna akaunti za watumiaji wala seva yetu ya watumiaji, kwa kawaida hatuna data inayokutambulisha. Kwa data inayodhibitiwa moja kwa moja na Google, unapaswa pia kutumia haki zako moja kwa moja kwa mtoa huduma husika.</p>
+  <p><strong>Haki za kikanda:</strong> Kulingana na nchi au jimbo unaloishi (zikiwemo, miongoni mwa nyingine, Marekani, Uswisi, Brazili, Kanada, Japani, Korea Kusini, Australia, New Zealand na nchi nyingine ambako Programu inapatikana), sheria husika za ndani zinaweza kukupa haki za ziada za kufikia, kurekebisha, kufuta, kuhamisha, kupinga au kuondoa ridhaa ya uchakataji wa data au matangazo yaliyobinafsishwa. Unaweza kutumia chaguo hizi kupitia mipangilio ya faragha ndani ya Programu (inapopatikana), mipangilio ya kifaa chako na duka la programu, au kwa kuwasiliana nasi kupitia anwani ya barua pepe katika Sehemu ya 10.</p>
+
+  <h2>9. Mabadiliko ya Sera Hii</h2>
+  <p>Tukisasisha sera hii, tutachapisha toleo lililosasishwa kwenye ukurasa huu pamoja na tarehe husika ya marekebisho.</p>
+  <p>Sera hii inapatikana katika lugha kadhaa. Toleo la Kihispania ndilo la asili; tafsiri zinatolewa kwa urahisi wako. Ikiwa kuna tofauti yoyote kati ya matoleo, toleo la Kihispania ndilo litakalotumika, isipokuwa sheria ya nchi yako inapohitaji vinginevyo.</p>
+
+  <h2>10. Mawasiliano</h2>
+  <p>Nando Player inatolewa na mhusika anayewajibika na msanidi programu ufuatao:</p>
+  <ul>
+    <li><strong>Aina:</strong> msanidi programu binafsi.</li>
+    <li><strong>Jina:</strong> Miguel Ángel Puertas Vélez.</li>
+    <li><strong>Anwani:</strong> Alborada de Monjas, calle Juan de Aragón 9C, Quito, Pichincha, Ekwado.</li>
+    <li><strong>Barua pepe:</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>.</li>
+    <li><strong>Simu:</strong> <a href="tel:+593978682525">+593 97 868 2525</a>.</li>
+    <li><strong>Afisa wa ulinzi wa data za kibinafsi:</strong> Miguel Ángel Puertas Vélez (<a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>).</li>
+  </ul>
+  <p>Unaweza kutumia maelezo haya ya mawasiliano kwa maswali yoyote kuhusu sera hii, ushughulikiaji wa data ya kibinafsi, Nando Player au Nando Pro.</p>
+
+  <footer>Nando Player — Sera ya Faragha · Tazama pia <a href="terms.html">Vigezo na Masharti</a></footer>
+</main>
+</body>
+</html>
