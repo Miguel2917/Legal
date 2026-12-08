@@ -95,7 +95,7 @@
     <a href="../index.html">Español</a> · <span>English</span>
   </nav>
   <h1>Nando Player Privacy Policy</h1>
-  <p class="meta">Last updated: December 6, 2026</p>
+  <p class="meta">Last updated: December 8, 2026</p>
 
   <p>This policy explains what information <strong>Nando Player</strong> (the "App"), developed by Miguel Ángel Puertas Vélez ("we", "us", or "the developer"), uses when you use it. Nando Player is a music player that works with the audio files stored on your device. It does not require an account and does not operate a server with user profiles or music libraries.</p>
 
@@ -103,7 +103,7 @@
 
   <h2>1. Information We Do NOT Collect</h2>
   <p>We do not ask you to create a Nando Player account and we do not directly request your name, email address, phone number, ID document, or banking details. We have no remote access to your music files or lyrics. Your library, playlists, favorites, recent searches, custom images or GIFs, Tag Editor customizations (title, artist, album, genre, year, track number, album art, and artist avatars), settings, playback history, lyrics parsed from metadata or local files, and listening stats ("Your Summary" and "My Historical Summary") are stored locally and are not sent to our servers. Furthermore, when you voluntarily use <strong>Party Mode (Shared Sound)</strong> or <strong>Chromecast</strong>, audio streaming and synchronization take place exclusively within your own local Wi-Fi network or mobile Hotspot, never through Nando Player servers or over the internet.</p>
-  <p>The advertising and billing providers described in Section 4 may process identifiers, technical information, ad interactions, and purchase data to deliver their services. Nando Player never requests location permission and does not transmit GPS coordinates under any circumstances, including when discovering nearby Party Mode rooms (which relies solely on local network discovery, room codes, or optional NFC).</p>
+  <p>The advertising and billing providers described in Section 4 may process identifiers, technical information, ad interactions, and purchase data to deliver their services. Nando Player never requests location permission and does not transmit GPS coordinates under any circumstances, including when discovering nearby Party Mode rooms (which relies solely on local network discovery or room codes).</p>
 
   <h2>2. Permissions Requested by the App</h2>
   <table>
@@ -115,7 +115,6 @@
     <tr><td>Image picker, gallery, and files</td><td>To let you pick local images from your gallery to assign custom covers to songs or playlists, avatars to artists via the Tag Editor, or customize the visual mascot, as well as select local lyric files (such as <code>.lrc</code>) or folders for library filters (Nando Pro). Everything is processed solely on your phone and is never transmitted over the internet.</td></tr>
     <tr><td>Vibration</td><td>To provide tactile haptic feedback on controls and accessibility settings.</td></tr>
     <tr><td>Local network, Wi-Fi state &amp; Multicast</td><td>Used by <strong>Party Mode (Shared Sound)</strong> to discover nearby rooms within your same Wi-Fi network or mobile Hotspot, maintain a low-latency connection, and temporarily stream audio and sync pulses only within your local network; also used by <strong>Chromecast</strong> (Google Play variant) and for the third-party services described in Section 4 (ads, purchases, fonts, and store updates).</td></tr>
-    <tr><td>NFC (optional)</td><td>Hardware is not required. On devices with an active NFC chip, Party Mode optionally lets you write or read an NFC tag containing the room's local pairing link (<code>nandoplayer://party?...</code> with local IP, port, temporary PIN, and device name) to connect by tapping phones together. No NFC data is transmitted over the internet.</td></tr>
     <tr><td>Keep device awake (Wake Lock)</td><td>Prevents the system from suspending background playback or disconnecting Wi-Fi during active Running Mode or Party Mode sessions.</td></tr>
     <tr><td>USB Audio (external DAC)</td><td>Optional support to detect and play audio through external USB DAC converters or USB audio interfaces connected to your device.</td></tr>
   </table>
@@ -157,15 +156,14 @@
   <h2 style="border:none;margin-top:24px;font-size:15px;">4.6 Chromecast (Google Play variant)</h2>
   <p>If you choose to cast your music to a Chromecast or other Google Cast-compatible device, the App temporarily runs a small local server accessible only within your own Wi-Fi network to stream the file you are playing. This server shuts down when casting ends. The file never passes through Nando Player servers.</p>
 
-  <h2 style="border:none;margin-top:24px;font-size:15px;">4.7 Party Mode — Local Network Shared Audio (Wi-Fi / Hotspot / NFC)</h2>
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.7 Party Mode — Local Network Shared Audio (Wi-Fi / Hotspot)</h2>
   <p><strong>Party Mode (Shared Sound)</strong> lets you connect up to <strong>4 devices</strong> on your same local Wi-Fi network or mobile Hotspot (<strong>1 Host with Nando Pro and up to 3 guest speakers</strong> in free read-only mode) to play the Host's current audio track simultaneously.</p>
   <p>While a room remains active, participating devices temporarily exchange the following technical information strictly within your local network:</p>
   <ul>
     <li>the Android device model name (manufacturer and model), local IP address, port, and temporary room code/PIN;</li>
     <li>local UDP discovery announcements on the Wi-Fi or Hotspot network (host name, room code, guest count, and current track title) to display nearby rooms;</li>
-    <li>a local technical hardware-capability indicator (low-end device flag derived from available RAM and CPU cores) and periodic latency/clock pulses (<code>PING</code>/<code>PONG</code>) to maintain synchronization;</li>
-    <li>basic current-track metadata (title, artist, album, duration, and format), a downsized cover image (up to 256×256 px), ephemeral streaming of the current audio file, and—when the Host's file already contains embedded lyrics or a local <code>.lrc</code> file—on-demand read-only lyrics display (capped at 128 KB), all protected by a temporary per-track token and a <code>no-store</code> header (without downloading, copying, or permanently saving anything on the guest phone); and</li>
-    <li>optionally, a local NFC link (<code>nandoplayer://party?...</code>) containing the local IP, port, temporary PIN, and host name if the user enables NFC tag/reader pairing.</li>
+    <li>a local technical hardware-capability indicator (low-end device flag derived from available RAM and CPU cores) and periodic latency/clock pulses (<code>PING</code>/<code>PONG</code>) to maintain synchronization; and</li>
+    <li>basic current-track metadata (title, artist, album, duration, and format), a downsized cover image (up to 256×256 px), ephemeral streaming of the current audio file, and—when the Host's file already contains embedded lyrics or a local <code>.lrc</code> file—on-demand read-only lyrics display (capped at 128 KB), all protected by a temporary per-track token and a <code>no-store</code> header (without downloading, copying, or permanently saving anything on the guest phone).</li>
   </ul>
   <p>No Party Mode files, metadata, or data ever pass through Nando Player servers or are sent over the internet. The Host's temporary HTTP/WebSocket server shuts down and clears its memory as soon as you close the room or the App. <strong>Local network privacy notice:</strong> because local communication operates directly over your Wi-Fi or Hotspot without TLS encryption in order to prioritize low latency, other devices connected to the same local network could detect the room's UDP discovery announcements; we therefore recommend using Party Mode only on trusted private Wi-Fi networks or your own personal Hotspot.</p>
 
