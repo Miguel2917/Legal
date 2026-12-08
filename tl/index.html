@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patakaran sa Privacy — Nando Player</title>
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --ink: #201c26;
+    --ink-dim: #57505f;
+    --rule: #e4ddd0;
+    --accent: #6b2545;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17151b;
+      --ink: #eee9e2;
+      --ink-dim: #a79fb0;
+      --rule: #37313f;
+      --accent: #d68fb0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 6px;
+    line-height: 1.2;
+  }
+  .meta {
+    color: var(--ink-dim);
+    font-size: 14px;
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 18px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+  }
+  p, li { font-size: 15.5px; color: var(--ink); }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+  .box {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    font-size: 14.5px;
+    color: var(--ink-dim);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    margin: 16px 0;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  th { color: var(--ink-dim); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.03em; }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    color: var(--ink-dim);
+    font-size: 13px;
+  }
+  footer a { color: var(--ink-dim); text-decoration: underline; }
+  .lang-switch { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13.5px; color: var(--ink-dim); margin: 0 0 20px; }
+  .lang-switch span { font-weight: 600; color: var(--ink); }
+  .lang-switch a { text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+</style>
+<link rel="alternate" hreflang="es" href="https://miguel2917.github.io/Legal/">
+<link rel="alternate" hreflang="en" href="https://miguel2917.github.io/Legal/en/">
+<link rel="alternate" hreflang="pt" href="https://miguel2917.github.io/Legal/pt/">
+<link rel="alternate" hreflang="fr" href="https://miguel2917.github.io/Legal/fr/">
+<link rel="alternate" hreflang="de" href="https://miguel2917.github.io/Legal/de/">
+<link rel="alternate" hreflang="id" href="https://miguel2917.github.io/Legal/id/">
+<link rel="alternate" hreflang="ms" href="https://miguel2917.github.io/Legal/ms/">
+<link rel="alternate" hreflang="tl" href="https://miguel2917.github.io/Legal/tl/">
+<link rel="alternate" hreflang="sw" href="https://miguel2917.github.io/Legal/sw/">
+<link rel="alternate" hreflang="hi" href="https://miguel2917.github.io/Legal/hi/">
+<link rel="alternate" hreflang="ja" href="https://miguel2917.github.io/Legal/ja/">
+<link rel="alternate" hreflang="ko" href="https://miguel2917.github.io/Legal/ko/">
+<link rel="alternate" hreflang="x-default" href="https://miguel2917.github.io/Legal/en/">
+</head>
+<body>
+<main>
+  <nav class="lang-switch" aria-label="Wika"><a href="../index.html" hreflang="es" lang="es">Español</a> · <a href="../en/index.html" hreflang="en" lang="en">English</a> · <a href="../pt/index.html" hreflang="pt" lang="pt">Português</a> · <a href="../fr/index.html" hreflang="fr" lang="fr">Français</a> · <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> · <a href="../id/index.html" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../ms/index.html" hreflang="ms" lang="ms">Bahasa Melayu</a> · <span>Filipino</span> · <a href="../sw/index.html" hreflang="sw" lang="sw">Kiswahili</a> · <a href="../hi/index.html" hreflang="hi" lang="hi">हिन्दी</a> · <a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a> · <a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a></nav>
+  <h1>Patakaran sa Privacy ng Nando Player</h1>
+  <p class="meta">Huling na-update: Disyembre 8, 2026</p>
+
+  <p>Ipinapaliwanag ng patakarang ito kung anong impormasyon ang ginagamit ng <strong>Nando Player</strong> (ang "App"), na binuo ni Miguel Ángel Puertas Vélez ("kami" o "ang developer"), kapag ginagamit mo ito. Ang Nando Player ay isang music player na gumagana gamit ang mga audio file na naka-save sa iyong device. Hindi ito nangangailangan ng account at hindi ito nagpapatakbo ng server na may mga profile ng user o mga music library.</p>
+
+  <div class="box">Ipinamamahagi ang Nando Player sa pamamagitan ng Google Play at gumagamit ito ng mga serbisyo ng Google gaya ng AdMob, Google Play Billing at Chromecast. Kung ipamamahagi ito sa ibang app store sa hinaharap, ia-update muna namin ang patakarang ito upang ilarawan ang mga serbisyong gagamitin doon.</div>
+
+  <h2>1. Impormasyong HINDI Namin Kinokolekta</h2>
+  <p>Hindi ka namin hinihilingang gumawa ng Nando Player account, at hindi namin direktang hinihingi ang iyong pangalan, email address, numero ng telepono, dokumento ng pagkakakilanlan o detalye ng bangko. Wala kaming remote na access sa iyong mga music file o lyrics. Ang iyong library, mga playlist, mga paborito, mga kamakailang paghahanap, mga custom na larawan o GIF, mga pagbabago sa Tag Editor (pamagat, artist, album, genre, taon, numero ng track, album cover at mga avatar ng artist), mga setting, kasaysayan ng pag-play, mga lyrics na binasa mula sa metadata o mga lokal na file, at mga istatistika ng pakikinig ("Iyong Buod" at "Aking Makasaysayang Buod") ay naka-save lamang sa iyong device at hindi ipinapadala sa aming mga server. Bukod dito, kapag kusang-loob mong ginamit ang <strong>Party Mode (Sound System)</strong> o <strong>Chromecast</strong>, ang audio streaming at pag-sync ay nangyayari lamang sa loob ng sarili mong lokal na Wi-Fi network o mobile Hotspot, hindi kailanman dumadaan sa mga server ng Nando Player o sa internet.</p>
+  <p>Ang mga provider ng advertising at pagbabayad na inilarawan sa Seksyon 4 ay maaaring magproseso ng mga identifier, teknikal na impormasyon, interaksyon sa mga ad at datos ng pagbili upang maibigay ang kanilang mga serbisyo. Hindi kailanman humihingi ang Nando Player ng pahintulot sa lokasyon at hindi ito nagpapadala ng mga GPS coordinate sa anumang pagkakataon, kabilang kapag naghahanap ng mga kalapit na kuwarto ng Party Mode (na umaasa lamang sa paghahanap sa lokal na network o sa mga Room Code).</p>
+
+  <h2>2. Mga Pahintulot na Hinihingi ng App</h2>
+  <table>
+    <tr><th>Pahintulot</th><th>Para saan ito ginagamit</th></tr>
+    <tr><td>Audio / storage ng media</td><td>Upang mabasa ang mga music file na nasa iyong device na, para mailista at ma-play ang mga ito. Hindi kailanman ina-upload ng App ang mga file na ito kahit saan.</td></tr>
+    <tr><td>Mga notification / foreground service</td><td>Upang ipakita ang mga kontrol sa pag-play sa notification panel at sa lock screen habang nakikinig ka ng musika.</td></tr>
+    <tr><td>Bluetooth</td><td>Upang makontrol ang pag-play mula sa mga Bluetooth headphone o speaker at sa Android Auto.</td></tr>
+    <tr><td>Pagkilala sa pisikal na aktibidad (Android 10+)</td><td>Ginagamit lamang ng Running Mode (isang opsyonal na feature) upang bilangin ang iyong mga hakbang at tantiyahin ang layong natakbo habang tumatakbo nang may musika. Pinoproseso at sine-save lamang ang datos na ito sa iyong device — hindi ito kailanman ipinapadala sa anumang server.</td></tr>
+    <tr><td>Pagpili ng larawan, gallery at mga file</td><td>Upang makapili ka ng mga lokal na larawan mula sa iyong gallery para maglagay ng custom na cover sa mga kanta o playlist, mga avatar sa mga artist gamit ang Tag Editor, o i-customize ang visual mascot, at upang makapili ng mga lokal na file ng lyrics (gaya ng <code>.lrc</code>) o mga folder para sa mga filter ng library (Nando Pro). Lahat ay pinoproseso lamang sa iyong telepono at hindi kailanman ipinapadala sa internet.</td></tr>
+    <tr><td>Vibration</td><td>Upang magbigay ng haptic feedback sa mga kontrol at sa mga setting ng accessibility.</td></tr>
+    <tr><td>Lokal na network, estado ng Wi-Fi at Multicast</td><td>Ginagamit ng <strong>Party Mode (Sound System)</strong> upang makahanap ng mga kalapit na kuwarto sa parehong Wi-Fi network o mobile Hotspot, mapanatili ang koneksyong mababa ang latency, at pansamantalang magpadala ng audio at mga sync signal sa loob lamang ng iyong lokal na network; ginagamit din ng <strong>Chromecast</strong> at ng mga serbisyo ng third party na inilarawan sa Seksyon 4 (mga ad, pagbili, font at update mula sa store).</td></tr>
+    <tr><td>Panatilihing gising ang device (Wake Lock)</td><td>Pinipigilan ang system na itigil ang pag-play sa background o idiskonekta ang Wi-Fi habang aktibo ang isang session ng Running Mode o Party Mode.</td></tr>
+    <tr><td>USB Audio (panlabas na DAC)</td><td>Opsyonal na suporta upang makilala at mag-play ng audio sa pamamagitan ng mga panlabas na USB DAC o mga USB audio interface na nakakonekta sa iyong device.</td></tr>
+  </table>
+
+  <h2>3. Datos na Naka-save Lamang sa Iyong Device</h2>
+  <p>Sine-save ng App, sa iyong telepono lamang, ang datos na kailangan ng mga feature nito: mga paboritong kanta, mga playlist, mga kamakailang paghahanap, mga larawan o GIF na pinili mo, mga pagbabago sa metadata mula sa Tag Editor (pamagat, artist, album, genre, taon, numero ng track, mga custom na cover at mga itinalagang avatar), mga setting ng equalizer, visual na tema, mga filter ng library, mga lyrics na kinuha sa device mismo mula sa metadata ng iyong mga kanta o mula sa mga lokal na file (gaya ng mga <code>.lrc</code> file) na pinamamahalaan mo, cache ng waveform, at ang kasaysayan ng pag-play na ginagamit upang buuin ang "Iyong Buod" at "Aking Makasaysayang Buod". Kung gagamitin mo ang Running Mode, sine-save din nang lokal ang tagal ng session, mga hakbang, layo at tinatayang calories.</p>
+  <p>Sine-save din ng App nang lokal sa mga preference ng iyong device ang: isang random at anonimong teknikal na identifier upang maiwasan ang mga dobleng muling pagkonekta sa <strong>Party Mode</strong> (sa guest mode, awtomatiko ang acoustic na pag-sync, at ang na-stream na audio, mga cover at opsyonal na lokal na lyrics ay pinoproseso lamang nang pansamantala sa memory sa ilalim ng patakarang <code>no-store</code> at hindi kailanman dina-download o sine-save sa database o storage ng guest device), ang iyong mga preference sa <strong>Menu ng Accessibility</strong> (Mono Audio, Balanse sa Tainga, Linaw ng Boses, malalaking kontrol, full-screen na mga galaw, haptic feedback, Tagapag-anunsyo ng Kanta sa Boses, mataas na contrast, napakalaking teksto at nabawasang galaw), at mga lokal na palatandaan ng estado ng App (oras ng pag-expire ng mga benepisyong kusang-loob na nakuha sa panonood ng mga rewarded ad —4 na oras na pass na walang banner ad, 24 na oras na pag-unlock ng tema at 2 oras na session ng Running Mode—, estado ng mga seasonal na visual na kampanya, estado ng kahilingang mag-rate, bersyon ng mga legal na tuntuning tinanggap, at —kung naaangkop— isang minimal na teknikal na palatandaan ng saklaw ng edad at ang timestamp nito para sa pagsunod sa batas, upang manatiling aktibo ang proteksyon sa ad kahit offline, nang hindi nagse-save ng petsa ng kapanganakan o dokumento ng pagkakakilanlan). Kapag nagbahagi ka ng card mula sa "Iyong Buod", "Aking Makasaysayang Buod" o sa kasaysayan ng Running Mode, pansamantalang gumagawa ang App ng PNG na larawan sa lokal na cache upang maipasa ito sa share menu ng Android. Hindi ipinapadala ng Nando Player ang alinman sa nilalamang ito sa mga panlabas na server o sa mga provider ng advertising o pagbabayad.</p>
+  <p>Maaari mong burahin ang impormasyong ito sa pamamagitan ng pag-clear ng app data ng Nando Player sa mga setting ng Android o sa pag-uninstall ng App. Pinapayagan din ng ilang feature na direktang burahin ang kanilang datos sa loob ng App.</p>
+
+  <h2>4. Mga Serbisyo ng Third Party at mga Feature ng Lokal na Network</h2>
+  <p>Ginagamit ng App ang mga sumusunod na provider at feature ng lokal na network. Pinoproseso ng bawat panlabas na provider ang impormasyon ayon sa sarili nitong mga tuntunin at patakaran sa privacy:</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.1 Google AdMob (advertising)</h2>
+  <p>Nagpapakita ang libreng bersyon ng mga ad mula sa Google AdMob: isang banner at, kung gusto mo, mga rewarded ad na kusang-loob mong pinapanood. Maaaring iproseso ng AdMob ang iyong advertising ID, IP address, mga detalye ng device at operating system, pangunahing impormasyon ng App at mga interaksyon sa ad upang magpakita ng mga ad, sukatin ang performance, pigilan ang pandaraya at —kung pumayag ka— i-personalize ang mga ad. Hindi kailanman ibinabahagi sa AdMob ang iyong musika, mga playlist, mga paborito at mga session ng Running Mode.</p>
+  <p>Kung saan hinihingi ng naaangkop na batas (gaya ng sa Switzerland, Brazil at ilang estado ng U.S.), ipinapakita ng App ang consent form o mga opsyon sa privacy ng Google (UMP) bago o habang ginagamit ang App, upang mapili mo o —kung available— mabago ang iyong mga kagustuhan mula sa mga setting ng App. Bukod dito, kapag ipinahiwatig ng Google Play na ang isang user ay menor de edad o nasa isang hurisdiksyon na may sapilitang pagbabahagi ng age signal na hindi pa nabe-verify, awtomatikong inilalapat ng Nando Player ang age-restricted na pagtrato ng AdMob (<code>AgeRestrictedTreatment</code>), nagtatakda ng pinakamataas na rating ng nilalaman ng ad na angkop sa edad (<code>G</code> o <code>PG</code> depende sa kaso) at pinapatay ang personalized na advertising. Maaari mo ring limitahan ang pag-personalize ng ad sa mga setting ng iyong device (Mga Setting → Google → Mga Ad). Karagdagang impormasyon: <a href="https://policies.google.com/technologies/ads?hl=fil" target="_blank" rel="noopener">Patakaran ng Google sa mga Ad</a> at <a href="https://support.google.com/admob/answer/10502938?hl=fil" target="_blank" rel="noopener">Mga Patakaran sa Privacy para sa mga AdMob Publisher</a>.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.2 Google Play Billing (pagbili ng Nando Pro)</h2>
+  <p>Kung bibili ka ng "Nando Pro", ang transaksyon ay pinoproseso ng <strong>Google Play Billing</strong>. Hindi namin natatanggap o sine-save ang numero ng iyong card o mga detalye ng iyong bank account. Pana-panahong sinusuri ng App ang estado ng pagbili sa Google Play (kabilang ang lokal na pag-verify ng cryptographic signature) at sine-save nang lokal ang karapatan sa pagbili upang ma-unlock ang mga kaukulang feature. Kung kumpirmahin ng Google Play na ang isang pagbili ay na-refund, kinansela o binawi, awtomatikong inaalis ng App ang access sa Nando Pro at nire-reset ang mga eksklusibong filter ng library; hindi binabawi ng mga pansamantalang error habang offline ang naka-save na estado.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.3 Google Fonts (mga font)</h2>
+  <p>Maaaring mag-download ang App ng ilang font mula sa mga server ng Google sa unang pagkakataong kailanganin ang mga ito upang ipakita ang mga visual na tema. Natatanggap ng Google ang network request, kasama ang iyong IP address at mga teknikal na detalye ng koneksyon, ngunit hindi isinasama ng Nando Player sa request na iyon ang iyong musika o anumang iba pang lokal na nilalaman ng App.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.4 Chromecast</h2>
+  <p>Kung pipiliin mong i-cast ang iyong musika sa isang Chromecast o ibang device na tugma sa Google Cast, pansamantalang nagpapatakbo ang App ng maliit na lokal na server na maa-access lamang sa loob ng sarili mong Wi-Fi network upang i-stream ang file na pinapatugtog mo. Nagsasara ang server na ito kapag natapos ang pag-cast. Hindi kailanman dumadaan ang file sa mga server ng Nando Player.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.5 Party Mode — Pagbabahagi ng Audio sa Lokal na Network (Wi-Fi / Hotspot)</h2>
+  <p>Sa <strong>Party Mode (Sound System)</strong>, maaari mong ikonekta ang hanggang <strong>4 na device</strong> sa parehong lokal na Wi-Fi network o mobile Hotspot (<strong>1 Host na may Nando Pro at hanggang 3 guest speaker</strong> sa libreng read-only mode) upang sabay-sabay na i-play ang kasalukuyang track ng Host.</p>
+  <p>Habang aktibo ang isang kuwarto, pansamantalang nagpapalitan ang mga kalahok na device ng sumusunod na teknikal na impormasyon sa loob lamang ng iyong lokal na network:</p>
+  <ul>
+    <li>ang pangalan ng modelo ng Android device (manufacturer at modelo), lokal na IP address, port at pansamantalang Room Code/PIN;</li>
+    <li>mga lokal na UDP discovery announcement sa Wi-Fi o Hotspot network (pangalan ng Host, Room Code, bilang ng mga guest at pamagat ng kasalukuyang kanta) upang ipakita ang mga kalapit na kuwarto;</li>
+    <li>isang lokal na teknikal na palatandaan ng kakayahan ng hardware (palatandaan ng low-end na device batay sa available na RAM at bilang ng CPU core) at pana-panahong mga signal ng latency/orasan (<code>PING</code>/<code>PONG</code>) upang mapanatili ang pag-sync; at</li>
+    <li>pangunahing metadata ng kasalukuyang track (pamagat, artist, album, haba at format), isang pinaliit na cover (hanggang 256×256 px), pansamantalang streaming ng kasalukuyang audio file, at —kung ang file ng Host ay may naka-embed nang lyrics o lokal na <code>.lrc</code> file— pagpapakita ng lyrics na read-only kapag hiniling (hanggang 128 KB), na lahat ay protektado ng pansamantalang token para sa bawat track at ng header na <code>no-store</code> (nang walang dina-download, kinokopya o permanenteng sine-save sa telepono ng guest).</li>
+  </ul>
+  <p>Walang file, metadata o datos ng Party Mode na dumadaan sa mga server ng Nando Player o ipinapadala sa internet. Nagsasara at nililinis ang memory ng pansamantalang HTTP/WebSocket server ng Host sa sandaling isara mo ang kuwarto o ang App. <strong>Paunawa sa privacy ng lokal na network:</strong> dahil ang lokal na komunikasyon ay direktang dumadaan sa iyong Wi-Fi o Hotspot nang walang TLS encryption upang unahin ang mababang latency, maaaring matukoy ng ibang device na nakakonekta sa parehong lokal na network ang mga UDP discovery announcement ng kuwarto; kaya inirerekomenda naming gamitin lamang ang Party Mode sa mga pinagkakatiwalaang pribadong Wi-Fi network o sa sarili mong personal na Hotspot.</p>
+
+  <h2 style="border:none;margin-top:24px;font-size:15px;">4.6 Mga Update mula sa Store, Text-to-Speech (TTS) ng System at Pagbabahagi</h2>
+  <ul>
+    <li><strong>Google Play In-App Updates:</strong> ginagamit ng App ang opisyal na API ng Google Play upang tingnan kung may mas bagong bersyon at mag-alok ng mga flexible na update; direktang pinangangasiwaan ng Google Play ang request na iyon ayon sa mga patakaran ng Google.</li>
+    <li><strong>Google Play Age Signals API:</strong> sa mga hurisdiksyon lamang kung saan ito hinihingi ng lokal na batas (gaya ng California, Brazil at iba pang estado o bansa na may mga batas para protektahan ang mga menor de edad), kinukuha ng App mula sa opisyal na API ng Google Play ang mga naaangkop na feature na may kinalaman sa edad at —kung kailangan— ang saklaw ng edad ng user na ibinibigay ng Google Play (nang hindi ina-access ang mga petsa ng kapanganakan, pangalan o dokumento ng pagkakakilanlan), para lamang sumunod sa batas at ilapat ang mga setting ng advertising at pahintulot na angkop sa edad.</li>
+    <li><strong>Text-to-Speech (TTS) ng system:</strong> ang mga anunsyo sa boses ng Running Mode at ang "Tagapag-anunsyo ng Kanta sa Boses" ng Accessibility ay nagpapasa lamang ng teksto ng anunsyo (lumipas na oras/layo o pamagat ng kanta at artist) sa text-to-speech engine na naka-set sa iyong Android device, na gumagana ayon sa mga patakaran ng provider na pinili mo sa mga setting ng iyong telepono.</li>
+    <li><strong>Pagbabahagi ng mga card:</strong> kapag nagbahagi ka ng larawan mula sa "Iyong Buod", "Aking Makasaysayang Buod" o sa kasaysayan ng Running Mode, ang pansamantalang PNG file ay ipinapasa lamang sa panlabas na app na pipiliin mo sa share menu ng Android, at saklaw ito ng patakaran sa privacy ng app na iyon.</li>
+  </ul>
+
+  <div class="box">Sa madaling salita: wala kaming sariling mga server na may mga account ng user o mga music library. Lumalabas lamang ang datos sa iyong device kapag kailangan para sa mga feature ng advertising, pagbabayad, pag-download ng font, update mula sa store o lokal na network na inilarawan sa itaas. Nananatili sa iyong device ang iyong musika, mga playlist, mga paborito at mga session ng Running Mode o, sa kaso ng Chromecast at Party Mode, sa loob lamang ng iyong lokal na Wi-Fi o Hotspot network.</div>
+
+  <h2>5. Internasyonal na Paglilipat ng Datos</h2>
+  <p>May pandaigdigang imprastraktura ang Google. Depende sa iyong bansa o rehiyon, ang teknikal, advertising at transaksyonal na datos na inilarawan sa patakarang ito ay maaaring iproseso o i-save sa ibang bansa bukod sa iyo. Ang mga provider na ito ang nagtatakda kung saan nila ito pinoproseso at inilalapat nila ang mga pananggalang na nakasaad sa kanilang mga patakaran at kasunduan. Hindi naglilipat ang Nando Player sa ibang bansa ng iyong music library o ng anumang iba pang datos na naka-save lamang sa iyong device.</p>
+
+  <h2>6. Privacy ng mga Bata</h2>
+  <p>Hindi para sa mga bata ang Nando Player, at hindi namin sinasadyang hingin o kolektahin ang personal na impormasyong nakapagpapakilala mula sa mga menor de edad. Upang sumunod sa mga rehiyonal na batas na nagpoprotekta sa mga menor de edad sa mga app store (kabilang, bukod sa iba pa, ang California AB 1043, Alabama HB 161 at ang ECA Digital ng Brazil —Batas Blg. 15.211/2025—), maaaring tumanggap ang App ng mga signal ng saklaw ng edad na nagpoprotekta sa privacy nang direkta mula sa Google Play sa pamamagitan ng <strong>Play Age Signals API</strong>. Ginagamit lamang ang mga ito upang patayin ang personalized na advertising o behavioral profiling at ilapat ang mga limitasyon sa nilalaman at mga setting ng pahintulot na angkop sa edad, nang hindi nagse-save ng mga petsa ng kapanganakan o ibinabahagi ang mga signal na ito sa mga walang kaugnayang third party.</p>
+
+  <h2>7. Seguridad at Pagtatago ng Datos</h2>
+  <p>Nananatili ang lokal na datos sa loob ng ligtas na sandbox ng storage ng mga app ng Android hanggang sa burahin mo ito, i-clear ang datos ng App o i-uninstall ang App. Itinatago ng Google ang impormasyong pinoproseso nito sa mga panahong itinakda sa sarili nitong mga patakaran at hinihingi ng naaangkop na batas. Sa <strong>Party Mode</strong>, ang pansamantalang lokal na server (HTTP/WebSocket) at mga audio buffer ay umiiral lamang habang bukas ang kuwarto at agad na binubura kapag isinara ito; upang protektahan ang iyong lokal na privacy, gamitin lamang ang feature na ito sa mga pinagkakatiwalaang pribadong Wi-Fi network o sa personal na Hotspot. Gumagawa kami ng mga makatwirang hakbang upang limitahan sa kinakailangan lamang ang impormasyong ginagamit ng bawat feature.</p>
+
+  <h2 id="rights">8. Ang Iyong mga Pagpipilian at Karapatan</h2>
+  <p>Maaari mong kontrolin o burahin ang iyong datos sa mga sumusunod na paraan:</p>
+  <ul>
+    <li>burahin ang lokal na datos gamit ang mga opsyon sa loob ng Nando Player, sa mga setting ng app ng Android o sa pag-uninstall ng App;</li>
+    <li>baguhin ang iyong pagpili tungkol sa pag-personalize ng ad mula sa mga setting ng privacy ng App at ng iyong device;</li>
+    <li>pamahalaan ang mga pagbili, pagbabayad at kaugnay na datos sa pamamagitan ng iyong Google Play account; at</li>
+    <li>humiling ng impormasyon, pagwawasto, pagtutol o pagbura ng datos na nasa ilalim ng aming kontrol sa pamamagitan ng pag-email sa address na nakalista sa Seksyon 10.</li>
+  </ul>
+  <p>Dahil wala kaming mga account ng user o sariling server ng user, karaniwang wala kaming hawak na datos na nakapagpapakilala sa iyo. Para sa datos na direktang kinokontrol ng Google, dapat mo ring gamitin ang iyong mga karapatan nang direkta sa kaukulang provider.</p>
+  <p><strong>Mga karapatang rehiyonal:</strong> Depende sa bansa o estado kung saan ka nakatira (kabilang, bukod sa iba pa, ang Estados Unidos, Switzerland, Brazil, Canada, Japan, South Korea, Australia, New Zealand at iba pang bansa kung saan available ang App), maaaring bigyan ka ng naaangkop na lokal na batas ng karagdagang mga karapatang ma-access, iwasto, burahin, ilipat, tutulan o bawiin ang pahintulot sa pagproseso ng datos o sa personalized na advertising. Maaari mong gamitin ang mga pagpipiliang ito sa pamamagitan ng mga setting ng privacy sa loob ng App (kung available), ng mga setting ng iyong device at app store, o sa pakikipag-ugnayan sa amin sa email address sa Seksyon 10.</p>
+
+  <h2>9. Mga Pagbabago sa Patakarang Ito</h2>
+  <p>Kung ia-update namin ang patakarang ito, ilalathala namin ang na-update na bersyon sa pahinang ito kasama ang kaukulang petsa ng pagbabago.</p>
+  <p>Available ang patakarang ito sa ilang wika. Ang bersyong Espanyol ang orihinal; ibinibigay ang mga salin para sa iyong kaginhawahan. Kung may anumang pagkakaiba sa pagitan ng mga bersyon, ang bersyong Espanyol ang mananaig, maliban kung iba ang hinihingi ng batas ng iyong bansa.</p>
+
+  <h2>10. Pakikipag-ugnayan</h2>
+  <p>Ang Nando Player ay iniaalok ng sumusunod na responsableng partido at developer:</p>
+  <ul>
+    <li><strong>Uri:</strong> indibidwal na developer.</li>
+    <li><strong>Pangalan:</strong> Miguel Ángel Puertas Vélez.</li>
+    <li><strong>Address:</strong> Alborada de Monjas, calle Juan de Aragón 9C, Quito, Pichincha, Ecuador.</li>
+    <li><strong>Email:</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>.</li>
+    <li><strong>Telepono:</strong> <a href="tel:+593978682525">+593 97 868 2525</a>.</li>
+  </ul>
+  <p>Maaari mong gamitin ang mga detalyeng ito para sa anumang tanong tungkol sa patakarang ito, sa paghawak ng personal na datos, sa Nando Player o sa Nando Pro.</p>
+
+  <footer>Nando Player — Patakaran sa Privacy · Tingnan din ang <a href="terms.html">Mga Tuntunin at Kundisyon</a></footer>
+</main>
+</body>
+</html>
